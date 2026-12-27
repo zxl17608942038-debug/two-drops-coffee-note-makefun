@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Two Drops Left: The Passive-Aggressive Coffee Machine Note - one-liner for the make.fun bounty.
 
-Polite sting: two drops, taste the betrayal, not enough to forgive.
+Polite sting: two drops confirm the coffee, not the colleagueship.
+Final revision: polite opening, sharp close; verified twice.
 """
 import os
 from pathlib import Path
